@@ -1,0 +1,8 @@
+[package]
+name = "ara282"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 282 Pais & Escola — comunicação clara entre famílias e escola, local e privado"
+license = "MIT"
+
+[dependencies]
